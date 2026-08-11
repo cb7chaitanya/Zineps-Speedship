@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Zineps.Carriers\Zineps.Carriers.csproj" />
+    <ProjectReference Include="..\Speedship.Carrier\Speedship.Carrier.csproj" />
+    <ProjectReference Include="..\RapidPost.Carrier\RapidPost.Carrier.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

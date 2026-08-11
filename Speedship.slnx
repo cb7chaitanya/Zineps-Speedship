@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RapidPost.Carrier/RapidPost.Carrier.csproj" />
+    <Project Path="src/Speedship.Carrier/Speedship.Carrier.csproj" />
+    <Project Path="src/Zineps.Auth/Zineps.Auth.csproj" />
+    <Project Path="src/Zineps.Carriers/Zineps.Carriers.csproj" />
+    <Project Path="src/Zineps.Composition/Zineps.Composition.csproj" />
+    <Project Path="src/Zineps.Reconciliation/Zineps.Reconciliation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RapidPost.Carrier.Tests/RapidPost.Carrier.Tests.csproj" />
+    <Project Path="tests/Speedship.Carrier.Tests/Speedship.Carrier.Tests.csproj" />
+    <Project Path="tests/Zineps.Auth.Tests/Zineps.Auth.Tests.csproj" />
+    <Project Path="tests/Zineps.Composition.Tests/Zineps.Composition.Tests.csproj" />
+    <Project Path="tests/Zineps.Reconciliation.Tests/Zineps.Reconciliation.Tests.csproj" />
+  </Folder>
+</Solution>
